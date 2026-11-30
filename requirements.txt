@@ -1,0 +1,107 @@
+
+# Python Web Framework*****************
+fastapi
+uvicorn[standard]
+# Purpose: Run your FastAPI application.
+# FastAPI is the web framework; Uvicorn is the ASGI server that runs it.
+
+python-multipart
+# Purpose: Handle file uploads using multipart/form-data.
+# For example, when users upload PDF files to your chatbot:
+
+# LangChain****************
+langchain
+# Purpose: Build applications powered by LLMs.
+# It provides higher-level functionality for:
+# - Chains.
+# - Agent creation.
+# - Retrieval workflows.
+# - Prompt-based applications.
+
+langchain-core
+# Purpose: Provides the fundamental building blocks of LangChain.
+# Examples:
+# - Document
+# - PromptTemplate
+# - ChatPromptTemplate
+# - Runnable
+# - OutputParser
+
+langchain-community
+# Purpose: Provides integrations maintained in the LangChain community package.
+# Examples:
+# - Document loaders.
+# - External tools.
+# - Various vector store integrations.
+# - Other third-party integrations.
+
+langchain-text-splitters
+# Purpose: Split large documents into smaller chunks.
+# Why is this needed?
+# Imagine a PDF containing 100 pages. Sending the entire document to an LLM may exceed its context limit or produce inefficient retrieval.
+
+# LLM Provider - Groq
+langchain-groq
+# Purpose: Connect LangChain with Groq-hosted LLMs.
+
+# Embeddings - Hugging Face
+sentence-transformers
+# Purpose: Convert text into numerical vectors (embeddings).
+
+langchain-huggingface
+# Purpose: Integrate Hugging Face embedding models with LangChain.
+
+# Vector Database - Pinecone
+langchain-pinecone
+# Purpose: Connect Pinecone with LangChain.
+# It helps you:
+# - Store document embeddings.
+# - Search similar documents.
+# - Retrieve relevant information for RAG.
+
+pinecone[grpc]
+# Purpose: Provides the Pinecone Python SDK.
+# It communicates with Pinecone's cloud vector database.
+# Why [grpc]?
+
+# It installs optional gRPC support, which can be useful for efficient communication with Pinecone.
+
+# The difference:
+# - pinecone: The database client SDK.
+# - langchain-pinecone: The integration between Pinecone and LangChain.
+
+
+
+
+# Document Processing
+pypdf
+# Purpose: Extract text and information from PDF files.
+
+# Environment Variables
+python-dotenv
+# Purpose: Load secret credentials and configuration from a .env file.
+
+# LangChain Experimental Features
+langchain-experimental
+# Purpose: Provides experimental LangChain components.
+# Examples include:
+# - Experimental agents.
+# - Pandas DataFrame agents.
+# - SQL-related agent functionality.
+# - Other features that may change between releases.
+# You don't need this package for a basic RAG application. Install it only if your project uses one of its components.
+# I. Agentic AI
+
+# Agentic AI - LangGraph
+langgraph
+# Purpose: Build stateful, multi-step AI workflows and agents.
+# It provides:
+# - Nodes.
+# - Edges.
+# - Conditional routing.
+# - Loops.
+# - State management.
+# - Human-in-the-loop workflows.
+
+-e .
+fonttools
